@@ -45,4 +45,4 @@ Colored pencils suit most paper and allow shading. Markers give bold color on th
 
 Yes. Single-sided or perforated pages can be trimmed, mounted on card, and personalized with a message.
 
-Find a festive [christmas colouring book](https://www.blissshine.com/christmas-coloring-books-adult-coloring-pages/) for your next quiet moment and share your finished pages on a website built with [Webflow](https://webflow.com/).
+Find a festive [christmas colouring book](https://www.blissshine.com/christmas-coloring-books-adult-coloring-pages/) for your next quiet moment and explore this [related Bliss Shine guide](https://abolana.webflow.io/posts/bliss-shine).
