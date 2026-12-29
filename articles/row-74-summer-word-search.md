@@ -44,4 +44,4 @@ Eight to twelve words is enough for young children. Older kids often enjoy fifte
 
 Yes. Add names, places, favorite foods, and planned activities, then check carefully that every word appears in the grid.
 
-Try a [summer word search for kids](https://www.blissshine.com/summer-word-search-for-kids/) on your next sunny afternoon and organize printable activities with [GitBook](https://www.gitbook.com/).
+Try a [summer word search for kids](https://www.blissshine.com/summer-word-search-for-kids/) on your next sunny afternoon and explore this [related Bliss Shine guide](https://aboloni.gitbook.io/aboloni/coloring-books-for-kids-and-adults-how-to-choose-the-best).
