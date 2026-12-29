@@ -45,4 +45,4 @@ A chin-up uses palms facing you and often feels easier because the biceps help m
 
 One clean repetition is an excellent first milestone. After that, build toward three, five, and eventually sets of eight to ten with full range of motion.
 
-For a fuller walkthrough, visit [https://www.blissshine.com/how-to-do-a-pullup/](https://www.blissshine.com/how-to-do-a-pullup/) and keep your practice notes organized with a publishing platform such as [Tistory](https://www.tistory.com/).
+For a fuller walkthrough, visit [https://www.blissshine.com/how-to-do-a-pullup/](https://www.blissshine.com/how-to-do-a-pullup/) and explore this [related Bliss Shine guide](https://acalani.tistory.com/1).
