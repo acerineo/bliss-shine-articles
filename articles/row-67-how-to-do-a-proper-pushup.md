@@ -45,4 +45,4 @@ Pushups train the pushing muscles well, but balance them with pulling exercises 
 
 It does not need to touch. Lower through a comfortable, controlled range without collapsing or resting your weight on the floor.
 
-For more guidance, visit [https://www.blissshine.com/how-to-do-a-proper-pushup/](https://www.blissshine.com/how-to-do-a-proper-pushup/) and explore website-building tools such as [Webflow](https://webflow.com/) for sharing your training progress.
+For more guidance, visit [https://www.blissshine.com/how-to-do-a-proper-pushup/](https://www.blissshine.com/how-to-do-a-proper-pushup/) and explore this [related Bliss Shine guide](https://abolana.webflow.io/posts/bliss-shine).
