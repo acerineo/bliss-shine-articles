@@ -44,4 +44,4 @@ Eight to twelve words works for young children. Older players often enjoy fiftee
 
 Yes. Choose a themed list, place the longest words first, fill the gaps with random letters, and verify every answer before printing.
 
-Enjoy a cozy [word search winter](https://www.blissshine.com/winter-word-search-puzzle/) puzzle on your next cold day and share seasonal printables through a platform such as [Systeme.io](https://systeme.io/).
+Enjoy a cozy [word search winter](https://www.blissshine.com/winter-word-search-puzzle/) puzzle on your next cold day and explore this [related Bliss Shine guide](https://blissaura50.systeme.io/blog/puzzle-gratuit-en-ligne).
