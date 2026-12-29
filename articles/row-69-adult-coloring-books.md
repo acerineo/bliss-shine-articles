@@ -45,4 +45,4 @@ Colored pencils are versatile and forgiving. Markers give bold color but require
 
 Pick a theme you love, medium detail, thick single-sided paper, and a binding that opens comfortably.
 
-Explore more [coloring books for adults](https://www.blissshine.com/adult-coloring-books-coloring-books-for-adults/) and organize your coloring notes or guides with [GitBook](https://www.gitbook.com/).
+Explore more [coloring books for adults](https://www.blissshine.com/adult-coloring-books-coloring-books-for-adults/) and explore this [related Bliss Shine guide](https://aboloni.gitbook.io/aboloni/coloring-books-for-kids-and-adults-how-to-choose-the-best).
