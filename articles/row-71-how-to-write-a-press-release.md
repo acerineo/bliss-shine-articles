@@ -47,4 +47,4 @@ Timeliness, local relevance, useful data, a notable achievement, or a clear bene
 
 No. Keep it factual and objective, and let evidence and quotes carry the enthusiasm.
 
-For more detail, visit [https://www.blissshine.com/how-to-write-a-press-release/](https://www.blissshine.com/how-to-write-a-press-release/) and publish supporting updates on a blog platform such as [Tistory](https://www.tistory.com/).
+For more detail, visit [https://www.blissshine.com/how-to-write-a-press-release/](https://www.blissshine.com/how-to-write-a-press-release/) and explore this [related Bliss Shine guide](https://acalani.tistory.com/1).
