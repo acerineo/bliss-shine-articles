@@ -45,4 +45,4 @@ Specific context, verifiable results, named sources where appropriate, direct qu
 
 Yes, especially for qualitative topics, but use concrete observations, examples, timelines, and quotes so the outcome is still clear.
 
-For a step-by-step guide, visit [https://www.blissshine.com/how-to-write-a-case-study/](https://www.blissshine.com/how-to-write-a-case-study/) and consider sharing your work through a platform such as [Systeme.io](https://systeme.io/).
+For a step-by-step guide, visit [https://www.blissshine.com/how-to-write-a-case-study/](https://www.blissshine.com/how-to-write-a-case-study/) and explore this [related Bliss Shine guide](https://blissaura50.systeme.io/blog/puzzle-gratuit-en-ligne).
