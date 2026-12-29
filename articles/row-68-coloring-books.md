@@ -45,4 +45,4 @@ There are suitable books for toddlers through adults. The key is matching detail
 
 Crayons and colored pencils work on most paper. Markers need thicker, single-sided pages to prevent bleed-through.
 
-Browse more ideas at [https://www.blissshine.com/coloring-books-best-types-kids-adults/](https://www.blissshine.com/coloring-books-best-types-kids-adults/) and create a simple page to share your finished art with [Carrd](https://carrd.co/).
+Browse more ideas at [https://www.blissshine.com/coloring-books-best-types-kids-adults/](https://www.blissshine.com/coloring-books-best-types-kids-adults/) and explore this [related Bliss Shine guide](https://blissshine.carrd.co/#row37).
