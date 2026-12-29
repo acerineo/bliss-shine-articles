@@ -44,4 +44,4 @@ Ten to fifteen words works for children. Adults often enjoy fifteen to twenty-fi
 
 Yes. Choose a word list, place the longest words first, fill remaining spaces with random letters, and double-check the answer key.
 
-Find festive puzzles at [https://www.blissshine.com/christmas-word-search-puzzles/](https://www.blissshine.com/christmas-word-search-puzzles/) and share a holiday activity page using [Carrd](https://carrd.co/).
+Find festive puzzles at [https://www.blissshine.com/christmas-word-search-puzzles/](https://www.blissshine.com/christmas-word-search-puzzles/) and explore this [related Bliss Shine guide](https://blissshine.carrd.co/#row37).
